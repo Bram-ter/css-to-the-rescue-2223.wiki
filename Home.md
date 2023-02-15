@@ -1,7 +1,5 @@
 ## Week 1 CSS to the rescue
 
-## Week 1 CSS to the rescue
-
 ### Wat wil ik gaan gebruiken?
 
 De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de volgende onderwerpen mij interessant om te onderzoeken:
