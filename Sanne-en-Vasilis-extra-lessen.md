@@ -14,10 +14,10 @@ Vijfde: kleur
 
 ### Inset
 
-Ze je voor de waardes om een box-shadow aan de binnenkant te zetten
+Inset voor de waardes om een box-shadow aan de binnenkant te zetten
 
 ```
-box-shadow: inset  
+box-shadow: inset 5em 1em gold;
 ```
 
 ### Clip-path
