@@ -1,6 +1,8 @@
 ## Week 1 CSS to the rescue
 
-### Ideeën
+## Week 1 CSS to the rescue
+
+### Wat wil ik gaan gebruiken?
 
 De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de volgende onderwerpen mij interessant om te onderzoeken:
 
@@ -11,6 +13,8 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Animeren:** Hoewel ik bij FED2 al heb gespeeld met wat animaties wil ik voor deze opdracht kijken of ik CSS animaties nog iets geavanceerder kan uitproberen.
 
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
+
+### Ideegeneratie
 
 ## Week 2 CSS to the rescue
 
