@@ -14,6 +14,13 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 ### Ideegeneratie
 
+![Eerste ideeën](./img/schets1.jpg)
+
+![Idee verder uitwerken](./img/schets2.jpg)
+
+![Voorbeelden van idee](./img/game1.gif)
+![Nog een voorbeeld van een idee](./img/game2.gif)
+
 ## Week 2 CSS to the rescue
 
 ## Week 3 CSS to the rescue
