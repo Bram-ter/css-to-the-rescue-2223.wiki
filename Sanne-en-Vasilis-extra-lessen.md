@@ -1,0 +1,129 @@
+# Vormpjes maken
+
+### Aspect-ratio
+
+Past zich aan de width van het element
+
+### Box-shadow
+
+Eerst: X
+Twee: Y
+Derde: spread/vervaging
+Vierde: kleur
+Vijfde: kleur
+
+### Inset
+
+Ze je voor de waardes om een box-shadow aan de binnenkant te zetten
+
+```
+box-shadow: inset  
+```
+
+### Clip-path
+
+Werkt niet goed samen met box-shadow. Handig om er een container om te zetten en die een box-shadow te geven.
+
+```
+clip-path: polygon(50% 0%, 100% 100%, 0% 100%, 0% 0%);
+```
+
+De eerste waarde is X en de tweede waarde is Y
+
+### Border-radius
+
+```
+border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%
+```
+
+Werkt ook weer met X voor de eerste rij met waardes en Y voor de laatste rij
+
+### Radial-gradient
+
+Closest side is de dichtbijzijnde kant
+
+```
+background-image: radial-gradient(
+closest-side,
+green 50%,
+red 40%,
+yellow 33%
+);
+```
+
+Eerst kan je een extra waarde aangeven, daarna kleuren in de gradient die je ook weer waardes kan geven om het aantal ruimte aan te geven.
+
+# :has()
+
+Werd gepitched als de parent selector. Werkt met elementen en classes.
+
+### Voorbeelden met selectoren
+
+```
+h1:has(+ time) {
+	color: red;
+}
+```
+
+Als de time direct na de h1 komt geef de styling.
+
+```
+h1:has(~ time) {
+	color: red;
+}
+```
+
+Kijkt naar alle elementen in de parent en zoek naar een time.
+
+```
+h1:has(+ p time) {
+	color: red;
+}
+```
+
+Als er een p na komt met een time element erin.
+
+### Met inputs
+
+accent-color is de systeem kleur.
+
+```
+body:has(#decor:checked) {
+	background-color: red;
+}
+```
+
+
+```
+body:has(#steen:checked) img{
+	filter: grayscale(1);
+}
+```
+
+Als de button gecheckd is dan word het filter toegepast op  de img in de body
+
+```
+body:has(#springen:checked):has(#steen:checked) img {
+	// animation
+}
+```
+
+Check of een andere checkbox al gecheckt is samen met de andere en voeg dan een animatie toe aan de img
+
+### Dropdowns
+
+```
+body:has( option[value='red']:checked) {
+	background-color: red;
+}
+```
+
+Als een value van de dropdown is geselecteerd verander de body background
+
+### Lijstjes
+
+```
+label:has(:checked):not( label:has(:checked) + label) {
+	background-color: red;
+}
+```
