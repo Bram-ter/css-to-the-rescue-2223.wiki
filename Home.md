@@ -1,7 +1,7 @@
 ## Week 1 CSS to the rescue
 
 <details>
-### Wat wil ik gaan gebruiken?
+<summary>Wat wil ik gaan gebruiken?</summary>
 
 De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de volgende onderwerpen mij interessant om te onderzoeken:
 
@@ -14,7 +14,7 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
 </details>
 <details>
-### Ideegeneratie
+<summary>Ideegeneratie</summary>
 <img src="./img/schets1.jpg" width="600px" alt="eerste schets">
 
 <img src="./img/schets2.jpg" width="600px" alt="tweede schets">
