@@ -1,5 +1,16 @@
 # Vormpjes maken
 
+Handige grid shortcut
+```
+place-content: center;
+```
+combinatie van align en justify
+
+```
+inset: value;
+```
+past margin toe aan alle kanten
+
 ### Aspect-ratio
 
 Past zich aan de width van het element
@@ -8,9 +19,9 @@ Past zich aan de width van het element
 
 Eerst: X
 Twee: Y
-Derde: spread/vervaging
-Vierde: kleur
-Vijfde: kleur
+Derde: Spread/vervaging
+Vierde: Kleur
+Vijfde: Kleur
 
 ### Inset
 
@@ -127,3 +138,38 @@ label:has(:checked):not( label:has(:checked) + label) {
 	background-color: red;
 }
 ```
+
+# 3D transformeren
+
+Kubus
+```
+// Scene //
+<div>
+
+	// Wrapper //
+	<div>
+		// Sides // 
+		<div></div>
+		<div></div>
+		<div></div>
+		<div></div>
+		<div></div>
+		<div></div>
+	</div>
+
+</div>
+```
+
+perspective op de parent, het verdwijnpunt. Hoe groter het getal, hoe verder weg het verdwijnpunt.
+
+```
+transform-origin: 50% 50%;
+```
+
+Zet het middelpunt, waar hij omheen draait
+
+```
+transform-style: preserve-3d;
+```
+
+Handig om op elk 3d element te zetten
