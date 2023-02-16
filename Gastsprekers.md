@@ -1,5 +1,5 @@
 <details>
-<summary>Gastspreker Kilian Valkhof</summary>
+<summary>Kilian Valkhof</summary>
 
 Kylian maakt een browser, om responsiveness mee te maken. polypain
 
