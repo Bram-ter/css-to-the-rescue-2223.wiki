@@ -13,8 +13,7 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
 
 ### Ideegeneratie
-
-![Eerste ideeën](./img/schets1.jpg)
+<img src="./img/schets1.jpg" width="400px" alt="eerste schets">
 
 ![Idee verder uitwerken](./img/schets2.jpg)
 
