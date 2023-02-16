@@ -118,3 +118,15 @@ Element stylen op basis van zijn inhoud. Browser begint aan het einde een css re
 webkit box reflection
 
 </details>
+
+<details>
+<summary>Spreker 1</summary>
+</details>
+
+<details>
+<summary>Spreker 2</summary>
+</details>
+
+<details>
+<summary>Spreker 3</summary>
+</details>
