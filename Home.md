@@ -17,8 +17,8 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 <img src="./img/schets2.jpg" width="400px" alt="tweede schets">
 
-![Voorbeelden van idee](./img/game1.gif)
-![Nog een voorbeeld van een idee](./img/game2.gif)
+<img src="./img/game1.gif" width="400px" alt="eerste inspiratie idee">
+<img src="./img/game2.gif" width="400px" alt="tweede inspiratie idee">
 
 ## Week 2 CSS to the rescue
 
