@@ -1,6 +1,7 @@
 <details>
 <summary>Kilian Valkhof</summary>
 
+
 Kylian maakt een browser, om responsiveness mee te maken. polypain
 
 Hij wil hardcore developers overtuigen dat je niet zo veel javascript nodigt hebt en dat het ook kan met css.
