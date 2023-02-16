@@ -13,9 +13,9 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
 
 ### Ideegeneratie
-<img src="./img/schets1.jpg" width="400px" alt="eerste schets">
+<img src="./img/schets1.jpg" width="500px" alt="eerste schets">
 
-<img src="./img/schets2.jpg" width="400px" alt="tweede schets">
+<img src="./img/schets2.jpg" width="500px" alt="tweede schets">
 
 <img src="./img/game1.gif" width="400px" alt="eerste inspiratie idee">
 <img src="./img/game2.gif" width="400px" alt="tweede inspiratie idee">
