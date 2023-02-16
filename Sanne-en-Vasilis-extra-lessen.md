@@ -141,7 +141,7 @@ label:has(:checked):not( label:has(:checked) + label) {
 
 # 3D transformeren
 
-Kubus
+### 3D Kubus 
 ```
 // Scene //
 <div>
