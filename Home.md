@@ -15,7 +15,7 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 ### Ideegeneratie
 <img src="./img/schets1.jpg" width="400px" alt="eerste schets">
 
-![Idee verder uitwerken](./img/schets2.jpg)
+<img src="./img/schets2.jpg" width="400px" alt="tweede schets">
 
 ![Voorbeelden van idee](./img/game1.gif)
 ![Nog een voorbeeld van een idee](./img/game2.gif)
