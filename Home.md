@@ -15,9 +15,9 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 </details>
 <details>
 <summary>Ideegeneratie</summary>
-<img src="./img/schets1.jpg" width="600px" alt="eerste schets">
+<img src="./img/schets1.jpg" width="700px" alt="eerste schets">
 
-<img src="./img/schets2.jpg" width="600px" alt="tweede schets">
+<img src="./img/schets2.jpg" width="700px" alt="tweede schets">
 
 <img src="./img/game1.gif" width="400px" alt="eerste inspiratie idee">
 <img src="./img/game2.gif" width="400px" alt="tweede inspiratie idee">
