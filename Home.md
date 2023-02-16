@@ -1,5 +1,6 @@
 ## Week 1 CSS to the rescue
 
+<details>
 ### Wat wil ik gaan gebruiken?
 
 De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de volgende onderwerpen mij interessant om te onderzoeken:
@@ -11,7 +12,8 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Animeren:** Hoewel ik bij FED2 al heb gespeeld met wat animaties wil ik voor deze opdracht kijken of ik CSS animaties nog iets geavanceerder kan uitproberen.
 
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
-
+</details>
+<details>
 ### Ideegeneratie
 <img src="./img/schets1.jpg" width="600px" alt="eerste schets">
 
@@ -19,6 +21,7 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 <img src="./img/game1.gif" width="400px" alt="eerste inspiratie idee">
 <img src="./img/game2.gif" width="400px" alt="tweede inspiratie idee">
+</details>
 
 ## Week 2 CSS to the rescue
 
