@@ -25,7 +25,7 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 <details>
 <summary>Feedback gesprekjes</summary>
-</details
+</details>
 
 ## Week 2 CSS to the rescue
 
