@@ -1,71 +1,103 @@
 <details>
 <summary>Kilian Valkhof</summary>
 
-# Kilian Valkhof
+Kylian maakt een browser, voor developers om responsiveness mee te maken/testem. De browser heet Polypane. Ook is hij hiernaast lid van het Electron governence team.
 
-Kylian maakt een browser, om responsiveness mee te maken. polypain
+Hij wil hardcore developers overtuigen dat je niet zo veel javascript nodigt hebt, en dat veel moeilijkheden die zij ondergaan ook opgelost kunnen worden met CSS. 
 
-Hij wil hardcore developers overtuigen dat je niet zo veel javascript nodigt hebt en dat het ook kan met css.
+Hij staat voor "de wet van de minste macht". Kies de minst krachtige taal waarmee je iets kan implementeren, Javascript kan traag zijn of kapot gaan, CSS en HTML niet, ze zijn declaratief.
 
-Electron governence team, 
+Met html en CSS vertel je wat de browser moet doen, en niet hoe zoals met Javascript.
 
-de wet van de minste macht. Kies de minst krachtige taal waarmee je iets kan implementeren. Javascript kan traag zijn kapot gaan, bij CSS en HTML niet. Ze zijn decalratief.
+Als je iets hebt geleerd, hoef je het niet opnieuw te leren (voorbeeld jaravascript carrousel). Omdat je het al een keer hebt geleerd sta je niet open voor nieuwere en misschien efficientere manieren.
 
-Met css en html vertel je wat de browser moet doen en niet hoe zoals met javascript.
-
-Als je iets hebt geleerd, hoef je het niet opnieuw te leren. (voorbeeld jaravascript carrousel) je staat niet open voor nieuwere en misschien efficientere manieren.
-
-Chrome en Safari kunnen een oneindig aantal developers betalen om een oneindig aantal features door te voeren. Chrome is hier de voorloper van.
+Chrome en Safari kunnen een oneindig aantal developers betalen om een oneindig aantal features door te voeren. Chrome is hier de voorloper van. Firefox komt dit te kort
 
 ### Wat zijn goede features?
 
 ##### Custom toggles
-Honderden javascript toggles. Het kan ook met html, door het "for" attribuut. 
+Honderden javascript toggles libraries. Het kan ook met html, door het "for" attribuut. 
 
-appearance none, deze vormcontrol word niet door de browser gerendered, (ik regel het wel)
+```
+Appearance: none;
+```
 
-nu kan je wel afters en befores gebruiken
+Deze formcontrol word niet door de browser gerendered, je zegt als het ware ik regel het zelf wel. Nu kan je wel afters en befores gebruiken
 
-:checked pseudo element ervoor zorgen dat de checkbox gestyled word. :focus-visible is voor mensen met een toetsenbord.
+```
+input:checked {
+    border: none;
+    outline: 2px solid deeppink;
+}
+``` 
 
-Outlines zijn belangrijk, zodat mensen zonder muis weten waar ze zijn. Mensen halen de outline vaak weg. 
+Dit pseudo element zorgt ervoor dat de checkbox gestyled word als hij aangevinkt word.
 
-contrast mode is speicale toegankelijkheid functie waardoor kleuren vervangen worden door kleuren die de gebruiker zelf kiest. 
+Outlines zijn belangrijk, zodat mensen zonder muis weten waar ze zijn. Mensen halen de outline vaak weg. Ook is contrast mode een goede toegankelijkheid functie waardoor kleuren vervangen worden door kleuren die de gebruiker zelf kiest. (niet de kleur die ze zelf instellen in hun Mac systeem dus.)
 
 ##### Datalist
 
-Hier ook weer honderden javascript librabries voor. Is gewoon een datalist voor.
+Voor een dropdown heb ook weer honderden javascript libraries voor. Dit is makkelijk op de losse met een datalist. In een datalist kan je zelf dingen typen en in een select heb je standaard waarden. 
 
-In een datalist kan je zelf dingen typen en in een select heb je standaard waarden. 
+Color pickers heb je ook in html met  `<input type="color">`
 
-color pickers kan ook in html. input type="color" je kan ook over je gehele browser een kleur pakken met de pipet. Gewoon met html.
+Je kan ook over je gehele browser een kleur pakken met de pipet. Gewoon met html.
 
-color-scheme: dark veranderd alle elementen naar ene dark color scheme versie.
+```
+section {
+	color-scheme: dark;
+}
+```
+
+Veranderd alle elementen naar een dark color scheme versie.
 
 ### Complex page transitions
 
-Vroeger zou je een transitie doen met jquery
+Vroeger zou je een transitie doen met jquery, kan tegenwoordig ook met CSS.
 
-scroll-behaviour: smooth. De browser bepaald hier zelf hoeveel resources hij gebruikt. Elk browser doet dit anders. Css variabel kan verwerkt worden in JavaScript.
+```
+section {
+	scroll-behavior: smooth;
+}
+```
 
-Voeg dit soort dingen toe als optie en maak het niet de standaard. prefer-reduced-motion.
+De browser bepaald hier zelf hoeveel resources hij gebruikt. Elk browser doet dit anders. CSS variabel kan verwerkt worden in JavaScript.
+
+Voeg dingen zoals animaties toe als optie, en maak het niet de standaard.
+
+```
+@media (prefers-reduced-motion) {
+  /* styles to apply if the user's settings are set to reduced motion */
+}
+```
 
 ##### Smooth
 
-scroll margin top. Geeft margin na het scrollen. Bepaald waar hij moet stoppen met scrollen. Je hebt ook scroll padding. margin en padding hebben allebei hun eigen situaties waarin je het gebruikt, maar de meeste mensen gebruiken margin.
+```
+section {
+	scroll-margin-top: 2em;
+}
+```
+Geeft margin na het scrollen. Bepaald waar hij moet stoppen met scrollen. Je hebt ook `scroll-padding`. margin en padding hebben allebei hun eigen situaties waarin je het gebruikt, maar de meest voorkomende is margin.
 
-::target als het element het target is kan je iets doen in css. 
+```
+:target {
+  border: 2px solid black;
+}
+``` 
 
-position: fixed is lastig te gebruiken. Je kan het alleen nog maar postioneren op basis van je scherm. position: sticky is een niewuwe variant. geupgrade versie. scrollt mee tot een bepaalde waarde. Ondanks dat hij stopt op een bepaalde waarde, scrollt hij toch wel mee met het parent element.
+Als het element het target is kan je iets doen in css. 
+
+`position: fixed` is lastig te gebruiken. Je kan het alleen nog maar positioneren op basis van je scherm. `position: sticky` is een nieuwe variant, een geupgrade versie. Scrollt mee tot een bepaalde waarde. Ondanks dat hij stopt op een bepaalde waarde, scrollt hij toch wel mee met het parent element.
 
 ### Carousels
 
-scoll-snap-type: X mandatory
-scoll-snap-type: X proximity
+`scroll-snap-type: x mandatory;`
+`scroll-snap-type: x proximity;`
 
-Vertelt waar elementen moeten stoppen tijdens het scrollen/swipen. start omdat het een logical property is. Een logical propery  betekent met de leesrichting mee (waar je begint met lezen).
+Vertelt waar elementen moeten stoppen tijdens het scrollen/swipen. Start omdat het een logical property is. Een logical propery betekent met de leesrichting mee (waar je begint met lezen).
 
-scoll-snap: center
+`scroll-snap-align: center;`
 
 Met javascript kost dit ontzettend veel code en wiskunde. Met de browser zeg je gewoon zet dit in het midden en dan werkt het met dit kleine stukje. Je bespaart dus veel code.
 
@@ -75,47 +107,87 @@ Alles wat verder op de pagina staan hoeven iet meteen zichtbaar te zijn en dus t
 
 ##### Force downloads
 
-als je forceert gedoawnload wil laten worden, het download attribuut
+Als je iets forceert gedownload wil laten worden, kan je het download attribuut toevoegen.
+```
+<a href="/images/example.jpg" download>
+```
 
 ## Accordions and modals
 
-details en summary element hebben een native oplossing om een accordion te maken. "open" attribuut zorgt ervoor dat hij standaard open staat. 
+Details en summary element hebben een native oplossing om een accordion te maken. "open" attribuut zorgt ervoor dat hij standaard open staat. 
 
-::marker zorgt ervoor dat je een pijltje kan vervangen. En dan kan je weer zeggen dat als hij open is, verander het icoontje.
+```
+<details open>  
+  <summary>title1</summary>  
+  <p>text1</p>  
+  <p>text2</p>  
+</details>
+```
 
-Summary heeft geen indicatie dat het klikbaar is. Het mist hierdoor affordance/toegankelijkheid. Hover toevoegen kan helpen.
+```
+li::marker {
+    content: '✝ ';
+    font-size: 1.2em;
+}
+```
+
+Zorgt ervoor dat je een pijltje kan vervangen door bijvoorbeeld een icon.
+
+Een summary element heeft geen indicatie dat het klikbaar is. Het mist hierdoor affordance/toegankelijkheid. `:hover` toevoegen kan helpen.
 
 ## Dialog
 
-Betere alert of confirm zoals in javascript. In javascript mag je niks anders doen totdat je alert klaar is. Dit kan wel met dialog. in de dialog stop je een form met een method. method="dialog"
+```
+<dialog open>
+  <p>Greetings, one and all!</p>
+  <form method="dialog">
+    <button>OK</button>
+  </form>
+</dialog>
+```
 
-showmodal. modals zitten in de toplayer van de pagina die is nieuw, hier is dus geen z-index meer voor nodig. 
+Betere versie van een alert of confirm zoals in javascript. In javascript mag je niks anders doen totdat je alert klaar is. Dit kan wel met dialog. in de dialog stop je een form met een method.
 
-In het form kan je buttons een value geven. met javascript kan je een close event aanroepen. en kijken welke button is aangeklikt. Daarom kan je dan vervolgens weer een extra optie na geven zoals een confirmation venster.
+`showModal()` modals zitten in de toplayer van de pagina die is nieuw, hier is dus geen `z-index` meer voor nodig. 
+
+In een form kan je buttons een value geven. met javascript kan je een close event aanroepen. en kijken welke button is aangeklikt. Daarom kan je dan vervolgens weer een extra optie na geven zoals een confirmation venster.
 
 ## Stop using JS in the future 
 
 ### Masonry layout
 
-grid-template-rows: masonry
+```
+section {
+  display: grid;
+  grid-template-rows: masonry;
+}
+```
+
+Is nog experimenteel, maar kan gebruikt worden om een pinterest idee te genereren.
 
 ### Selectmenu
 
 Verbeterde versie van het select element
 
-Ieder onderdeel van de selectmenu is apart stylebbaar. dropdown menu is nu stylebaar, en je kan de elementen zelf neerzetten met bijvoorbeeld een grid.
+Ieder onderdeel van de selectmenu is apart stylebaar. Dropdown menu is nu stylebaar, en je kan de elementen zelf neerzetten met bijvoorbeeld een grid.
 
 ### Container queries
 
 Kijken naar de afmetingen van een element, media queries naar de hele browser
 
-50 cqw = container query width
+cqw = container query width
 
 ### :has()
 
 Element stylen op basis van zijn inhoud. Browser begint aan het einde een css regel met lezen.
 
-webkit box reflection
+```
+-webkit-box-reflect: above;
+-webkit-box-reflect: below;
+-webkit-box-reflect: left;
+-webkit-box-reflect: right;
+```
+
 
 </details>
 
