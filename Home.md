@@ -35,6 +35,8 @@ Ook hebben de andere leerlingen hun projecten laten zien. Hier heb ik de volgend
 
 - Sundous liet als laatste haar project zien. Zij had veel verschillende radars en een knop gemaakt. Hierbij vond ik het leuk hoe zij de knop een wijzer had gegeven die kon bewegen. 
 
+Verder ben ik zelf van plan om te kijken naar gradiënts en wil een start gaan maken aan het samenvoegen van mijn gemaakte projecten tot een soort eindopdracht.
+
 </details>
 
 ## Week 2 CSS to the rescue
