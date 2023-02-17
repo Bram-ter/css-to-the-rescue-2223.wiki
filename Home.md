@@ -25,6 +25,16 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 <details>
 <summary>Feedback gesprekjes</summary>
+
+Tijdens de feedback gesprekjes heb ik laten zien waar ik aan gesleuteld heb afgelopen week. Hierbij heb ik laten zien wat een variable font kan, hoe ik mijn 3D kubus heb gemaakt en hoe ik heb gespeeld met animaties voor de kubus. 
+
+Ook hebben de andere leerlingen hun projecten laten zien. Hier heb ik de volgende dingen van opgestoken.
+- Er is niet een juiste manier op iets aan te pakken. Daniel liet zijn project met bergen zien, hierbij had hij de bergen gemaakt met divjes en borders. Hierop zei Sanne dat het een "oude" maar geen verkeerde manier was om dit te doen. Hij had het zelf liever met een gradiënt gedaan en zei dat een clip-path ook nog had gekunt. 
+
+- Eva liet haar vuurwerk project zien. Hierbij had zij verschillende vormpjes gemaakt en legde zij uit wat er ongeveer de bedoeling van was. Een van deze vormpjes zou een geluidje afspelen als je er op zou klikken. Dit vond ik interessant omdat ik niet wist dat dit mogelijk was met alleen html en css. 
+
+- Sundous liet als laatste haar project zien. Zij had veel verschillende radars en een knop gemaakt. Hierbij vond ik het leuk hoe zij de knop een wijzer had gegeven die kon bewegen. 
+
 </details>
 
 ## Week 2 CSS to the rescue
