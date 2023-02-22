@@ -49,21 +49,6 @@ border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%
 
 Werkt ook weer met X voor de eerste rij met waardes en Y voor de laatste rij
 
-### Radial-gradient
-
-Closest side is de dichtbijzijnde kant
-
-```
-background-image: radial-gradient(
-closest-side,
-green 50%,
-red 40%,
-yellow 33%
-);
-```
-
-Eerst kan je een extra waarde aangeven, daarna kleuren in de gradient die je ook weer waardes kan geven om het aantal ruimte aan te geven.
-
 # :has()
 
 Werd gepitched als de parent selector. Werkt met elementen en classes.
@@ -173,3 +158,63 @@ transform-style: preserve-3d;
 ```
 
 Handig om op elk 3d element te zetten
+
+# Gradients
+
+### Linear-gradient
+
+Op zijn minst twee kleuren
+
+`45deg` gaat met de klok mee
+
+```
+background-image: linear-gradient(
+	to left bottom,
+	blue 50%,
+	green 0
+);
+```
+
+Als je 0 typt begint hij waar het element ervoor eindigd
+
+### Radial-gradient
+
+`closest-side` geef je mee aan wat 100% is
+
+`circle at left` 
+
+```
+background-image: radial-gradient(
+	circle,
+	green 50%,
+	red 40%,
+	yellow 33%
+);
+```
+
+Eerst kan je een extra waarde aangeven, daarna kleuren in de gradient die je ook weer waardes kan geven om het aantal ruimte aan te geven.
+
+### Conic-gradient
+
+Schaakbordje maken is nu heel makkelijk
+
+```
+background-image: conic-gradient(
+	green 25%,
+	red 0 50%,
+	green 0 75%,
+	red 0
+);
+```
+
+`at 25% 25%` geef je het middelpunt mee aan
+
+`from 30deg at 25% 25%`  draait hem en zet hij hem op die plaats
+
+Als je browser het niet aankan maakt hij de lijnen een beetje pixelig. Dat kan je fixen dor de lijnen een beetje pixelig te maken.
+
+`background-position:` kan je de gradient postioneren als deze groter is dan 100%.
+
+### Meerdere gradients
+
+De eerste gradient die je schrijft ligt bovenop. Met meerdere gradients kan je ook andere  elementen meerdere properties geven.
