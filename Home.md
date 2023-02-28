@@ -41,6 +41,18 @@ Als plan voor volgende week ben ik zelf van plan om te kijken naar gradiënts, e
 
 ## Week 2 CSS to the rescue
 
+### Experimentjes en foutjes
+
+### Wat heb ik geleerd?
+
+### Wat ga ik volgende week doen?
+
 ## Week 3 CSS to the rescue
+
+### Experimentjes en foutjes
+
+### Wat heb ik geleerd?
+
+### Wat ga ik volgende week doen?
 
 ## Week 4 CSS to the rescue
