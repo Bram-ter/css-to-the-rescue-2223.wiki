@@ -46,16 +46,16 @@ Hierbij was er een ding wat anders moest dan bij andere fonts en dat is het form
 /* Text */
 
 article h1 {
-	font-size: 5em;
-	transition: 2s;
-	font-stretch: 50%;
-	font-variation-settings: 'wght' 100, 'slnt' 0, 'opsz' 16, 'CASL' 0.15;
+ font-size: 5em;
+ transition: 2s;
+ font-stretch: 50%;
+ font-variation-settings: 'wght' 100, 'slnt' 0, 'opsz' 16, 'CASL' 0.15;
 }
 
 form:has(label:last-of-type input:checked) ~ article h1 {
-	font-size: 20em;
-	font-variation-settings: 'wght' 900, 'slnt' -12, 'opsz' 248, 'CASL' 0.86;
-	font-stretch: 193%;
+ font-size: 20em;
+ font-variation-settings: 'wght' 900, 'slnt' -12, 'opsz' 248, 'CASL' 0.86;
+ font-stretch: 193%;
 }
 ```
 
@@ -107,18 +107,18 @@ De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde
 ```
 body > ul li {
 background-color: hsl(
-	calc(150 / var(--length) * var(--index)),
-	100%,
-	50%
-	)
+ calc(150 / var(--length) * var(--index)),
+ 100%,
+ 50%
+ )
 ;
 
 transform:
-	rotate( calc(360deg / var(--length) * var(--index)))
-	translate(
-	calc(30vw / var(--length) * var(--index)),
-	calc(-1vh / var(--length) * var(--index))
-	)
+ rotate( calc(360deg / var(--length) * var(--index)))
+ translate(
+ calc(30vw / var(--length) * var(--index)),
+ calc(-1vh / var(--length) * var(--index))
+ )
 ;
 
 }
