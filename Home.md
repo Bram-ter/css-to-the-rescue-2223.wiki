@@ -22,11 +22,11 @@ Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen
 
 Deze week heb ik geëxperimenteerd met het maken van een 3D kubus, variable fonts en heb ik geprobeerd met CSS een soort exponentiële groei te maken.
 
-##### 3D kubus
+### 3D kubus
 
 
 
-##### Variable font
+### Variable font
 
 Na de uitleg van Fasilis over wat hij allemaal had gemaakt ben ik geïnspireerd geraakt en wilde ik variable fonts gaan onderzoeken. Het vette hieraan vond ik dat je het niet alleen bij letters kan laten, maar ook eventueel kan gebruiken om iconen te animeren. Ik neem https://whirlybirdie.com/ als voorbeeld hier. Ergens midden op de website hebben zij een font gemaakt dat alleen uit letters bestaat die je gewoon normaal als een "a" typt maar het een icoontje verschijnt die je zelf aan kan passen. 
 
@@ -65,7 +65,7 @@ Een ding om voor op te passen is wel dat `font-variation-settings` bij elk font 
 
 ---***Gifje van de uitkomst***---
 
-##### Exponentiële groei
+### Exponentiële groei
 
 Een tijdje terug hoorde ik Sanne zeggen dat hij het jammer vond dat er in CSS nog geen manier is om een soort random functie aan te roepen. Hierdoor ben ik benieuwd geraakt of het mogelijk is om een soort formule/random functie is CSS te maken. Hierbij heeft Sanne mee het algemene uitgelegd over hoe hij het deed en liet hij het volgende vuurwerkshow voorbeeld zien dat hij had gemaakt. https://codepen.io/shooft/pen/BaONQmz
 
@@ -142,11 +142,11 @@ Volgende week wilde ik wel kijken of ik iets met gradients voor elkaar kan krijg
 
 Deze week heb ik start gemaakt aan een vuurwerkshow + bedieningspaneel. Verder was het belangrijkste wat ik wilde onderzoeken deze week of ik een soort random function kon nabootsen met CSS. Hierbij had ik dus een sterrenlucht met willeurig knipperende sterren en een lucht met wolken die van links naar rechts, en van rechts naar links zouden bewegen.
 
-##### Lucht met wolken
+#### Lucht met wolken
 
 
 
-##### Lucht met sterren
+#### Lucht met sterren
 
 
 
