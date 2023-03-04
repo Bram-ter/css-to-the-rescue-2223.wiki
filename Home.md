@@ -20,6 +20,7 @@ Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen
 
 ### Experimentjes en foutjes
 
+<<<<<<< HEAD
 Deze week heb ik geëxperimenteerd met het maken van een 3D kubus, variable fonts en heb ik geprobeerd met CSS een soort exponentiële groei te maken.
 
 ##### 3D kubus
@@ -130,16 +131,22 @@ Iets waar Sanne en Vasilis het vaak over hebben gehad was dat je door iets peron
 
 ---***foto van soort bloem***---
 
+=======
+>>>>>>> d90d4f64a4f308ec66f7ee856bae083d8a6248f2
 ### Wat heb ik geleerd?
 
 ### Wat ga ik volgende week doen?
 
+<<<<<<< HEAD
 Volgende week wilde ik wel kijken of ik iets met gradients voor elkaar kan krijgen aangezien daar ook een workshop over ga volgen bij Sanne. Ook heeft Sanne mij iets uitgelegd over hoe je met `index` en andere custom variables een soort formule kan maken dus daar wil ik ook zeker nog iets mee proberen te maken. Wat? Dat moet ik nog even bedenken in het weekend.
 
+=======
+>>>>>>> d90d4f64a4f308ec66f7ee856bae083d8a6248f2
 ## Week 3 CSS to the rescue
 
 ### Experimentjes en foutjes
 
+<<<<<<< HEAD
 Deze week heb ik start gemaakt aan een vuurwerkshow + bedieningspaneel. Verder was het belangrijkste wat ik wilde onderzoeken deze week of ik een soort random function kon nabootsen met CSS. Hierbij had ik dus een sterrenlucht met willeurig knipperende sterren en een lucht met wolken die van links naar rechts, en van rechts naar links zouden bewegen.
 
 ##### Lucht met wolken
@@ -150,6 +157,8 @@ Deze week heb ik start gemaakt aan een vuurwerkshow + bedieningspaneel. Verder w
 
 
 
+=======
+>>>>>>> d90d4f64a4f308ec66f7ee856bae083d8a6248f2
 ### Wat heb ik geleerd?
 
 ### Wat ga ik volgende week doen?
