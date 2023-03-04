@@ -1,7 +1,6 @@
 ## Week 1 CSS to the rescue
 
-<details>
-<summary>Wat wil ik gaan gebruiken?</summary>
+### Wat wil ik gaan gebruiken?
 
 De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de volgende onderwerpen mij interessant om te onderzoeken:
 
@@ -12,35 +11,149 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 **Animeren:** Hoewel ik bij FED2 al heb gespeeld met wat animaties wil ik voor deze opdracht kijken of ik CSS animaties nog iets geavanceerder kan uitproberen.
 
 **Nieuwe CSS functies:** Ik wil kijken of ik voor mijn eindopdracht zoveel mogelijk nieuwe en experimentele CSS features kan gebruiken.
-</details>
-<details>
-<summary>Ideegeneratie</summary>
-<img src="./img/schets1.jpg" width="700px" alt="eerste schets">
 
-<img src="./img/schets2.jpg" width="700px" alt="tweede schets">
+### Ideegeneratie
 
-<img src="./img/game1.gif" width="400px" alt="eerste inspiratie idee">
-<img src="./img/game2.gif" width="400px" alt="tweede inspiratie idee">
-</details>
-
-<details>
-<summary>Feedback gesprekjes</summary>
-
-Tijdens de feedback gesprekjes heb ik laten zien waar ik aan gesleuteld heb afgelopen week. Hierbij heb ik laten zien wat een variable font kan, hoe ik mijn 3D kubus heb gemaakt en hoe ik heb gespeeld met animaties voor de kubus. 
-
-Ook hebben de andere leerlingen hun projecten laten zien. Hier heb ik de volgende dingen van opgestoken.
-- Er is niet een juiste manier op iets aan te pakken. Daniel liet zijn project met bergen zien, hierbij had hij de bergen gemaakt met divjes en borders. Hierop zei Sanne dat het een "oude" maar geen verkeerde manier was om dit te doen. Hij had het zelf liever met een gradiënt gedaan en zei dat een clip-path ook nog had gekunt. 
-
-- Eva liet haar vuurwerk project zien. Hierbij had zij verschillende vormpjes gemaakt en legde zij uit wat er ongeveer de bedoeling van was. Een van deze vormpjes zou een geluidje afspelen als je er op zou klikken. Dit vond ik interessant omdat ik niet wist dat dit mogelijk was met alleen html en css. 
-
-- Sundous liet als laatste haar project zien. Zij had veel verschillende radars en een knop gemaakt. Hierbij vond ik het leuk hoe zij de knop een wijzer had gegeven die kon bewegen. 
-
-Als plan voor volgende week ben ik zelf van plan om te kijken naar gradiënts, en wil een start gaan maken aan het samenvoegen van mijn gemaakte projecten tot een soort eindopdracht.
-
-</details>
+Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen ben ik op de volgende twee ideeën gekomen.
 
 ## Week 2 CSS to the rescue
 
+### Experimentjes en foutjes
+
+Deze week heb ik geëxperimenteerd met het maken van een 3D kubus, variable fonts en heb ik geprobeerd met CSS een soort exponentiële groei te maken.
+
+##### 3D kubus
+
+
+
+##### Variable font
+
+Na de uitleg van Fasilis over wat hij allemaal had gemaakt ben ik geïnspireerd geraakt en wilde ik variable fonts gaan onderzoeken. Het vette hieraan vond ik dat je het niet alleen bij letters kan laten, maar ook eventueel kan gebruiken om iconen te animeren. Ik neem https://whirlybirdie.com/ als voorbeeld hier. Ergens midden op de website hebben zij een font gemaakt dat alleen uit letters bestaat die je gewoon normaal als een "a" typt maar het een icoontje verschijnt die je zelf aan kan passen. 
+
+Ik heb het helaas uit moeten proberen met een ander font omdat deze gratis was en de rest geld kostte. Ondanks dit vond het wel leuk om mee te spelen omdat ik eigenlijk gewoon 1 font had met alle properties. 
+
+```
+/* Fonts */
+@font-face {
+font-family: roboto-flex;
+src: url(../fonts/RobotoFlex.ttf) format('truetype-variations');
+}
+```
+
+Hierbij was er een ding wat anders moest dan bij andere fonts en dat is het format. Het font werkte de hele tijd niet en dat bleek nog aangepast te moeten zodat het geregistreerd staat als een variable font.
+
+```
+/* Text */
+
+article h1 {
+	font-size: 5em;
+	transition: 2s;
+	font-stretch: 50%;
+	font-variation-settings: 'wght' 100, 'slnt' 0, 'opsz' 16, 'CASL' 0.15;
+}
+
+form:has(label:last-of-type input:checked) ~ article h1 {
+	font-size: 20em;
+	font-variation-settings: 'wght' 900, 'slnt' -12, 'opsz' 248, 'CASL' 0.86;
+	font-stretch: 193%;
+}
+```
+
+Met het bovenste stukje code heb ik geprobeerd om de tekst te animeren doormidel van een radio button. Hierbij gebruikt een variable font ook weer nieuwe properties genaamd `font-variation-settings` waarmee je eigenschappen van het font kan veranderen. Verder nog een `font-stretch` om de tekst wat uit te rekken voor de leuk.
+
+Een ding om voor op te passen is wel dat `font-variation-settings` bij elk font andere properties heeft waardoor het dus per font verschilt op welke manier je ze aanspreekt. https://v-fonts.com/licenses/open-source op de website is goed te zien dat sommige variable fonts met hun eigen aanpasbare properties komen. 
+
+---***Gifje van de uitkomst***---
+
+##### Exponentiële groei
+
+Een tijdje terug hoorde ik Sanne zeggen dat hij het jammer vond dat er in CSS nog geen manier is om een soort random functie aan te roepen. Hierdoor ben ik benieuwd geraakt of het mogelijk is om een soort formule/random functie is CSS te maken. Hierbij heeft Sanne mee het algemene uitgelegd over hoe hij het deed en liet hij het volgende vuurwerkshow voorbeeld zien dat hij had gemaakt. https://codepen.io/shooft/pen/BaONQmz
+
+Met deze uitleg had ik een goed idee hoe ik het aan moest gaan pakken. Het eerste wat ik uit wilde gaan zoeken was hoe ik met een formule elementen moest gaan positioneren. Het idee hierachter was dan ook dat het niet uit zou moeten maken hoeveel `li` elementen er in de `ul` zouden staan, het moest altijd een mooie cirkel/spiraal vormen.
+
+```
+body > ul {
+--length: 20;
+}
+
+body > ul li:nth-of-type(1) { --index: 1; }
+body > ul li:nth-of-type(2) { --index: 2; }
+body > ul li:nth-of-type(3) { --index: 3; }
+body > ul li:nth-of-type(4) { --index: 4; }
+body > ul li:nth-of-type(5) { --index: 5; }
+body > ul li:nth-of-type(6) { --index: 6; }
+body > ul li:nth-of-type(7) { --index: 7; }
+body > ul li:nth-of-type(8) { --index: 8; }
+body > ul li:nth-of-type(9) { --index: 9; }
+body > ul li:nth-of-type(10) { --index: 10; }
+body > ul li:nth-of-type(11) { --index: 11; }
+body > ul li:nth-of-type(12) { --index: 12; }
+body > ul li:nth-of-type(13) { --index: 13; }
+body > ul li:nth-of-type(14) { --index: 14; }
+body > ul li:nth-of-type(15) { --index: 15; }
+body > ul li:nth-of-type(16) { --index: 16; }
+body > ul li:nth-of-type(17) { --index: 17; }
+body > ul li:nth-of-type(18) { --index: 18; }
+body > ul li:nth-of-type(19) { --index: 19; }
+body > ul li:nth-of-type(20) { --index: 20; }
+```
+
+Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij is het variabel in de parent `--length` het aantal child elementen en heeft elk child zijn eigen `--index` nummer. Hierdoor zou in de formule elk kind een andere uitkomst krijgen waardoor ze anders komen te staan.
+
+---***foto van de uitkomst***---
+
+De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde voor elk element anders zou maken. Zoals in de foto hierboven te zien is het dus een soort regenboog geworden.
+
+```
+body > ul li {
+background-color: hsl(
+	calc(150 / var(--length) * var(--index)),
+	100%,
+	50%
+	)
+;
+
+transform:
+	rotate( calc(360deg / var(--length) * var(--index)))
+	translate(
+	calc(30vw / var(--length) * var(--index)),
+	calc(-1vh / var(--length) * var(--index))
+	)
+;
+
+}
+```
+
+En het onderste stukje zorgt voor het effect waardoor het er als een spiraal uitziet doormiddel van `rotate` en met `translate` worden de elementen exponentieel neergezet soort van.
+
+Iets waar Sanne en Vasilis het vaak over hebben gehad was dat je door iets perongeluk fout te doen, ook iets heel moois kan maken. Dit gebeurde ook bij mij, door ergens perongeluk `*` in plaats van een `/` in te vullen kreeg ik het volgende resultaat.
+
+---***foto van soort bloem***---
+
+### Wat heb ik geleerd?
+
+### Wat ga ik volgende week doen?
+
+Volgende week wilde ik wel kijken of ik iets met gradients voor elkaar kan krijgen aangezien daar ook een workshop over ga volgen bij Sanne. Ook heeft Sanne mij iets uitgelegd over hoe je met `index` en andere custom variables een soort formule kan maken dus daar wil ik ook zeker nog iets mee proberen te maken. Wat? Dat moet ik nog even bedenken in het weekend.
+
 ## Week 3 CSS to the rescue
+
+### Experimentjes en foutjes
+
+Deze week heb ik start gemaakt aan een vuurwerkshow + bedieningspaneel. Verder was het belangrijkste wat ik wilde onderzoeken deze week of ik een soort random function kon nabootsen met CSS. Hierbij had ik dus een sterrenlucht met willeurig knipperende sterren en een lucht met wolken die van links naar rechts, en van rechts naar links zouden bewegen.
+
+##### Lucht met wolken
+
+
+
+##### Lucht met sterren
+
+
+
+### Wat heb ik geleerd?
+
+### Wat ga ik volgende week doen?
+
+Voor volgende week wil ik denk ik kijken wat er allemaal mogelijk is met data attributen, Stefan had dit voor zijn kubus gebruikt en hier ben ik wel verder geïnteresseerd naar. 
 
 ## Week 4 CSS to the rescue
