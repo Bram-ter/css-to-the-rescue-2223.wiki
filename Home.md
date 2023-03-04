@@ -35,8 +35,8 @@ Ik heb het helaas uit moeten proberen met een ander font omdat deze gratis was e
 ```
 /* Fonts */
 @font-face {
-font-family: roboto-flex;
-src: url(../fonts/RobotoFlex.ttf) format('truetype-variations');
+ font-family: roboto-flex;
+ src: url(../fonts/RobotoFlex.ttf) format('truetype-variations');
 }
 ```
 
