@@ -69,7 +69,7 @@ section ul li:nth-child(6) {
 }
 ```
 
-Nadat het blokje uiteindelijk stond was ik tevreden, maar ook een beetje geïrriteerd omdat ik best lang bezig was om het blokje goed neer te zetten.
+Nadat het blokje uiteindelijk stond was ik tevreden, maar ook een beetje geïrriteerd omdat ik best lang bezig was om het blokje goed neer te zetten. Ik heb hem uiteindelijk later bij het maken en animeren van het variable font ook meegenomen, dat is in de gifjes hieronder te zien.
 
 #### Variable font
 
