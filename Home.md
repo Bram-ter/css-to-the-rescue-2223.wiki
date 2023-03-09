@@ -275,8 +275,8 @@ Dit was ook een leuke challenge voor mij om gradients en masks beter onder de kn
 
 De eerste single div die ik na wilde maken was een telefoon icoontje van een oude Iphone interface van vroeger. 
 
--- Foto van voorbeeld--
--- Mijn voorbeeld--
+<img src="./img/phoneicon.png" width="400px" alt="Telefoon icoon van Iphone">
+<img src="./img/myphoneicon.png" width="400px" alt="Mijn uitgewerkte versie">
 
 Deze vond ik in het begin best tricky. De groene achtergrond met strepen lukte mij wel met een `repeating-linear-gradient` hieronder de code daarvoor
 
