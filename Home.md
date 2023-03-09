@@ -275,8 +275,8 @@ Dit was ook een leuke challenge voor mij om gradients en masks beter onder de kn
 
 De eerste single div die ik na wilde maken was een telefoon icoontje van een oude Iphone interface van vroeger. 
 
-<img src="./img/phoneicon.png" width="400px" alt="Telefoon icoon van Iphone">
-<img src="./img/myphoneicon.png" width="400px" alt="Mijn uitgewerkte versie">
+<img src="./img/phoneicon.png" width="300px" alt="Telefoon icoon van Iphone">
+<img src="./img/myphoneicon.png" width="300px" alt="Mijn uitgewerkte versie">
 
 Deze vond ik in het begin best tricky. De groene achtergrond met strepen lukte mij wel met een `repeating-linear-gradient` hieronder de code daarvoor
 
@@ -330,12 +330,12 @@ main div:nth-child(1):before {
 }
 ```
 
--- Foto van voorbeeld2--
--- Mijn voorbeeld2--
+<img src="./img/cameraicon.png" width="300px" alt="Camera icoon van Iphone">
+<img src="./img/mycameraicon.png" width="300px" alt="Mijn uitgewerkte versie">
 
 Voor het tweede project wilde ik een camera icoontje van hetzelfde oude Iphone scherm namaken. Hierbij heb ik weer de hulp van Sanne ingeschakeld aangezien ik totaal geen idee had hoe ik dit aan zou moeten pakken. Daar heeft hij de volgende schets voor gemaakt:
 
---Sanne schets--
+<img src="./img/sanne-schets.png" width="600px" alt="Schets gemaakt door Sanne">
 
 Na zijn uitleg doormiddel van deze schets werd het voor mij al een stuk duidelijker. Ik heb mijn code iets bij moeten werken maar ben uiteindelijk wel trots op het eindresultaat. 
 
