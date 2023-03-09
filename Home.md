@@ -146,7 +146,9 @@ body > ul li:nth-of-type(20) { --index: 20; }
 
 Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij is het variabel in de parent `--length` het aantal child elementen en heeft elk child zijn eigen `--index` nummer. Hierdoor zou in de formule elk kind een andere uitkomst krijgen waardoor ze anders komen te staan.
 
----***foto van de uitkomst***---
+<img src="./img/experiment1.png" width="400px" alt="Eerste foto van experiment">
+<img src="./img/experiment2.png" width="400px" alt="Tweede foto van experiment">
+<img src="./img/experiment3.png" width="400px" alt="Derde foto van experiment">
 
 De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde voor elk element anders zou maken. Zoals in de foto hierboven te zien is het dus een soort regenboog geworden.
 
