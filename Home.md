@@ -90,7 +90,6 @@ Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij
 <img src="./img/experiment1.png" width="400px" alt="Eerste testje met een formule">
 <img src="./img/experiment2.png" width="400px" alt="Tweede testje met een formule">
 <img src="./img/experiment3.png" width="400px" alt="Derde testje met een formule">
-<img src="./img/experiment4.png" width="400px" alt="Vierde testje met een formule">
 
 De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde voor elk element anders zou maken. Zoals in de foto hierboven te zien is het dus een soort regenboog geworden.
 
