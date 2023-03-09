@@ -129,7 +129,7 @@ Volgende week wilde ik wel kijken of ik iets met gradients voor elkaar kan krijg
 
 Deze week heb ik start gemaakt aan een vuurwerkshow + bedieningspaneel. Verder was het belangrijkste wat ik wilde onderzoeken deze week of ik een soort random function kon nabootsen met CSS. Hierbij had ik dus een sterrenlucht met willeurig knipperende sterren en een lucht met wolken die van links naar rechts, en van rechts naar links zouden bewegen.
 
-##### Lucht met sterren
+### Lucht met sterren
 
 Hierbij wilde ik kijken of ik weer met een formule de plaats en de snelheid van het flikkeren van de sterren kon sturen. 
 
@@ -165,7 +165,7 @@ Hierbij ook weer hetzelfde idee als ik had in een eerdere week. Doormiddel van e
 }
 ```
 
-##### Lucht met wolken
+### Lucht met wolken
 
 Voor dit experiment wilde ik kijken of ik de lucht met wolken kon animeren met zo'n formule van eerder. Het doel hierbij was dan dat de wolken allemaal anders van elkaar zouden bewegen in snelheid en richting.
 
