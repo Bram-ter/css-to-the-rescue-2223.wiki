@@ -75,7 +75,7 @@ Met deze uitleg had ik een goed idee hoe ik het aan moest gaan pakken. Het eerst
 
 ```
 body > ul {
---length: 20;
+--length: 5;
 }
 
 body > ul li:nth-of-type(1) { --index: 1; }
@@ -83,26 +83,11 @@ body > ul li:nth-of-type(2) { --index: 2; }
 body > ul li:nth-of-type(3) { --index: 3; }
 body > ul li:nth-of-type(4) { --index: 4; }
 body > ul li:nth-of-type(5) { --index: 5; }
-body > ul li:nth-of-type(6) { --index: 6; }
-body > ul li:nth-of-type(7) { --index: 7; }
-body > ul li:nth-of-type(8) { --index: 8; }
-body > ul li:nth-of-type(9) { --index: 9; }
-body > ul li:nth-of-type(10) { --index: 10; }
-body > ul li:nth-of-type(11) { --index: 11; }
-body > ul li:nth-of-type(12) { --index: 12; }
-body > ul li:nth-of-type(13) { --index: 13; }
-body > ul li:nth-of-type(14) { --index: 14; }
-body > ul li:nth-of-type(15) { --index: 15; }
-body > ul li:nth-of-type(16) { --index: 16; }
-body > ul li:nth-of-type(17) { --index: 17; }
-body > ul li:nth-of-type(18) { --index: 18; }
-body > ul li:nth-of-type(19) { --index: 19; }
-body > ul li:nth-of-type(20) { --index: 20; }
 ```
 
 Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij is het variabel in de parent `--length` het aantal child elementen en heeft elk child zijn eigen `--index` nummer. Hierdoor zou in de formule elk kind een andere uitkomst krijgen waardoor ze anders komen te staan.
 
----***foto van de uitkomst***---
+<img src="./img/experiment1.png" width="600px" alt="Eerste testje met een formule">
 
 De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde voor elk element anders zou maken. Zoals in de foto hierboven te zien is het dus een soort regenboog geworden.
 
