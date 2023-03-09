@@ -63,9 +63,9 @@ Met het bovenste stukje code heb ik geprobeerd om de tekst te animeren doormidel
 
 Een ding om voor op te passen is wel dat `font-variation-settings` bij elk font andere properties heeft waardoor het dus per font verschilt op welke manier je ze aanspreekt. https://v-fonts.com/licenses/open-source op de website is goed te zien dat sommige variable fonts met hun eigen aanpasbare properties komen. 
 
-<img src="./img/variable-font1.gif" width="500px" alt="Eerste testje met een variable font">
+<img src="./img/variable-font1.gif" width="400px" alt="Eerste testje met een variable font">
 
-<img src="./img/variable-font2.gif" width="500px" alt="Tweede testje met een variable font">
+<img src="./img/variable-font2.gif" width="400px" alt="Tweede testje met een variable font">
 
 ##### Exponentiële groei
 
