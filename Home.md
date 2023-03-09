@@ -448,14 +448,12 @@ border-radius:inherit;
 inset:0;
 
 background-image:
-
 linear-gradient(
  hsl(0, 0%, 93%),
  hsl(0, 0%, 53%)
 );
 
 -webkit-mask:
-
 radial-gradient(
  transparent 3.2em,
  hsl(0, 100%, 50%) 0%
