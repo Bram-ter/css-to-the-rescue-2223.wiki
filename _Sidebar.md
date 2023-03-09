@@ -1,7 +1,3 @@
-# Introductie
-
-* [Introductie](https://github.com/Bram-ter/css-to-the-rescue-2223/wiki/week1)
-
 # Weken
 
 * [Week 1](https://github.com/Bram-ter/css-to-the-rescue-2223/wiki/Week-1)
