@@ -16,5 +16,5 @@ De opdracht waar ik mee verder wil is het bedieningspaneel. Hierbij leken de vol
 
 Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen ben ik op de volgende twee ideeën gekomen.
 
-<img src="./img/schets1.jpg" width="400px" alt="Eerste schets">
-<img src="./img/schets2.jpg" width="400px" alt="Tweede schets">
+<img src="./img/schets1.jpg" width="600px" alt="Eerste schets">
+<img src="./img/schets2.jpg" width="600px" alt="Tweede schets">
