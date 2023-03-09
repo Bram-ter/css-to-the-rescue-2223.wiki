@@ -24,7 +24,52 @@ Deze week heb ik geëxperimenteerd met het maken van een 3D kubus, variable font
 
 #### 3D kubus
 
+Het eerste wat ik uit wilde zoeken was hoe ik 3D toe kon passen in CSS. Daarom ben ik na de workshop meteen aan de slag gegaan. 
 
+```
+section {
+ perspective: 20em;
+ transform-style: preserve-3d;
+}
+
+section ul {
+ transform-style: preserve-3d;
+}
+```
+
+```
+/* Front */
+section ul li:nth-child(1) {
+ transform: rotateY(0deg) translateZ(5em);
+}
+
+/* Back */
+section ul li:nth-child(2) {
+ transform: rotateY(180deg) translateZ(5em);
+}
+
+/* Right */
+section ul li:nth-child(3) {
+ transform: rotateY(90deg) translateZ(5em);
+}
+
+/* Left */
+section ul li:nth-child(4) {
+ transform: rotateY(-90deg) translateZ(5em);
+}
+
+/* Top */
+section ul li:nth-child(5) {
+ transform: rotateX(90deg) translateZ(5em);
+}
+
+/* Bottom */
+section ul li:nth-child(6) {
+ transform: rotateX(-90deg) translateZ(5em);
+}
+```
+
+Nadat het blokje uiteindelijk stond was ik tevreden, maar ook een beetje geïrriteerd omdat ik best lang bezig was om het blokje goed neer te zetten.
 
 #### Variable font
 
