@@ -85,9 +85,12 @@ body > ul li:nth-of-type(4) { --index: 4; }
 body > ul li:nth-of-type(5) { --index: 5; }
 ```
 
-Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij is het variabel in de parent `--length` het aantal child elementen en heeft elk child zijn eigen `--index` nummer. Hierdoor zou in de formule elk kind een andere uitkomst krijgen waardoor ze anders komen te staan.
+Het bovenste stukje is het meest belangrijke van de hele cirkel/spiraal. Hierbij is het variabel in de parent `--length` het aantal child elementen en heeft elk child zijn eigen `--index` nummer. Hierdoor zou in de formule elke child een andere uitkomst krijgen waardoor ze anders komen te staan. Hieronder verschillende testjes die ik heb uitgevoerd met het toevoegen van meer elementen:
 
-<img src="./img/experiment1.png" width="600px" alt="Eerste testje met een formule">
+<img src="./img/experiment1.png" width="400px" alt="Eerste testje met een formule">
+<img src="./img/experiment2.png" width="400px" alt="Tweede testje met een formule">
+<img src="./img/experiment3.png" width="400px" alt="Derde testje met een formule">
+<img src="./img/experiment4.png" width="400px" alt="Vierde testje met een formule">
 
 De kleuren in de foto zijn ook met een formule gegeneerd zodat het de hsl waarde voor elk element anders zou maken. Zoals in de foto hierboven te zien is het dus een soort regenboog geworden.
 
