@@ -18,3 +18,8 @@ Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen
 
 <img src="./img/schets1.jpg" width="600px" alt="Eerste schets">
 <img src="./img/schets2.jpg" width="600px" alt="Tweede schets">
+
+Dit zijn ideeën voor het uitwerken van een bedieningspaneel maar ook om iets te maken met 3D. Inspiratie heb ik opgedaan uit twee spelletjes die ik veel speelde als kind.
+
+<img src="./img/game1.gif" width="400px" alt="Spelletje dat ik veel speelde als kind">
+<img src="./img/game2.gif" width="400px" alt="Een ander spelletje dat ik veel speelde als kind">
