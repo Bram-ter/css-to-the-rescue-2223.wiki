@@ -117,7 +117,7 @@ En het onderste stukje zorgt voor het effect waardoor het er als een spiraal uit
 
 Iets waar Sanne en Vasilis het vaak over hebben gehad was dat je door iets perongeluk fout te doen, ook iets heel moois kan maken. Dit gebeurde ook bij mij, door ergens perongeluk `*` in plaats van een `/` in te vullen kreeg ik het volgende resultaat.
 
-<img src="./img/bloem.png" width="600px" alt="Foto van soort bloem">
+<img src="./img/bloem.png" width="800px" alt="Foto van soort bloem">
 
 ### Wat ga ik volgende week doen?
 
