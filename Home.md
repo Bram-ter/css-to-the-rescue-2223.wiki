@@ -409,7 +409,6 @@ inset: 0;
 border-radius: inherit;
 
 background-image:
-
 radial-gradient(
  transparent 2.6em,
  hsl(0, 0%, 16%) 20%
