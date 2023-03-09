@@ -22,11 +22,11 @@ Om ideeën te genereren ben ik wat uit gaan schetsen op papier. Door dit te doen
 
 Deze week heb ik geëxperimenteerd met het maken van een 3D kubus, variable fonts en heb ik geprobeerd met CSS een soort exponentiële groei te maken.
 
-##### 3D kubus
+#### 3D kubus
 
 
 
-##### Variable font
+#### Variable font
 
 Na de uitleg van Fasilis over wat hij allemaal had gemaakt ben ik geïnspireerd geraakt en wilde ik variable fonts gaan onderzoeken. Het vette hieraan vond ik dat je het niet alleen bij letters kan laten, maar ook eventueel kan gebruiken om iconen te animeren. Ik neem https://whirlybirdie.com/ als voorbeeld hier. Ergens midden op de website hebben zij een font gemaakt dat alleen uit letters bestaat die je gewoon normaal als een "a" typt maar het een icoontje verschijnt die je zelf aan kan passen. 
 
